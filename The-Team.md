@@ -10,3 +10,6 @@
 [Matteo Sangermani](https://www.ntnu.no/ansatte/matteo.sangermani)   
 [Nikhil Arora](https://www.ntnu.edu/employees/nikhil.arora)   
 [Marion Denos](https://www.ntnu.edu/employees/marion.denos)   
+
+**HUNT Cloud**  
+This course is made possible by the support of HUNT Cloud Staff including Oddgeir Lingaas Holmen, Signe Åsberg, Jakub Hudak, and Matus Kosut.
