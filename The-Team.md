@@ -1,10 +1,12 @@
 # Meet the Team! 
 
-Course leader Brooke Wolford is a Researcher and Marie Skłodowska-Curie Fellow in the Department of Public Health and Nursing at the NTNU in Trondheim, Norway. She has a PhD in Bioinformatics and a Master's in Statistics from the University of Michigan. 
+**Course leader**    
+Brooke Wolford is a Researcher and Marie Skłodowska-Curie Fellow in the Department of Public Health and Nursing at the NTNU in Trondheim, Norway. She has a PhD in Bioinformatics and a Master's in Statistics from the University of Michigan. 
 
-Guest Instructor Kelly Sovacool is a Bioinformatics Software Engineer at the Frederick National Laboratory for Cancer Research, Maryland, USA. She has a PhD in Bioinformatics from the University of Michigan. Together with Brooke, Kelly co-led the Girls Who Code Club at University of Michigan Department of Computational Medicine and Bioinformatics, teaching high school students Python for Data Science. Notably, Dr. Sovacool is a certified Software Carpentry instructor and co-led the development of a custom workshop curriculum integrating R, unix, and git.
+**Guest Instructor**  
+Kelly Sovacool is a Bioinformatics Software Engineer at the Frederick National Laboratory for Cancer Research, Maryland, USA. She has a PhD in Bioinformatics from the University of Michigan. Together with Brooke, Kelly co-led the Girls Who Code Club at University of Michigan Department of Computational Medicine and Bioinformatics, teaching high school students Python for Data Science. Notably, Dr. Sovacool is a certified Software Carpentry instructor and co-led the development of a custom workshop curriculum integrating R, unix, and git.
 
-Course facilitators
-[Matteo Sangermani](https://www.ntnu.no/ansatte/matteo.sangermani) 
-[Nikhil Arora](https://www.ntnu.edu/employees/nikhil.arora) 
-[Marion Denos](https://www.ntnu.edu/employees/marion.denos) 
+**Course facilitators**   
+[Matteo Sangermani](https://www.ntnu.no/ansatte/matteo.sangermani)   
+[Nikhil Arora](https://www.ntnu.edu/employees/nikhil.arora)   
+[Marion Denos](https://www.ntnu.edu/employees/marion.denos)   
