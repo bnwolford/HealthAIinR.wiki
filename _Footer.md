@@ -1,0 +1,1 @@
+All materials hosted here are subject to the licenses described in the [LICENSE file](https://github.com/bnwolford/HealthAIinR/blob/main/LICENSE.md).
