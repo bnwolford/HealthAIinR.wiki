@@ -4,7 +4,7 @@ This 1.5-day workshop at NTNU in Trondheim, Norway is geared towards students wi
 
 August 11-12, 2025   
 Register [here](https://forms.office.com/e/GpdEnJH7wm)  
-Course leader: [Brooke Wolford, PhD](https://www.ntnu.edu/employees/brookewo) [brookewo@ntnu.no](mailto:brookewo@ntnu.no)  
+Course leader: [Brooke Wolford, PhD](https://www.ntnu.edu/employees/brookewo) [(brookewo@ntnu.no)](mailto:brookewo@ntnu.no)  
 Guest instructor: [Kelly Sovacool, PhD](https://github.com/kelly-sovacool)  
 Virtual zoom meeting for HUNT Cloud onboarding: June 24, 14:00 CET  
 
