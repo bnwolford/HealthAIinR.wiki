@@ -1,19 +1,18 @@
 Frequently Asked Questions
 
-*Q: Do I need my own computer for the workshop?*
- 
+*Q: Do I need my own computer for the workshop?*   
 A: Yes, you need your own computer. In June we will help participants set up their access to the high throughput computing environment, HUNT Cloud, which you will access via a web browser and internet connection.
 
-*Q: Do I need to have used R before?* 
+*Q: Do I need to have used R before?*    
 A: No, in fact we expect a lot of beginners in the course. If you've used R before, we hope the first Module will be a good opportunity to solidify your knowledge.
 
-*Q: Where does the workshop take place?*. 
+*Q: Where does the workshop take place?*.   
 A: The workshop will be held on the NTNU Øya Campus. The room has not yet been booked. 
 
-*Q: When does the workshop take place?*   
+*Q: When does the workshop take place?*    
 A: The workshop will begin at 11:00 on August 11 and end at 18:00 followed by an optional course dinner. On August 12 we will begin at 9:00 and finish at 15:00.   
 
-*Q: Do I need to live in Trondheim to register?*  
+*Q: Do I need to live in Trondheim to register?*   
 A: No, however we will prioritize Norwegian students as we are sponsored by HUNT Cloud and Digital Life Norway Research School. Members of the DLN Research School may apply for travel grants.  
 
 *Q: Do I need to be a PhD student to register?*  
