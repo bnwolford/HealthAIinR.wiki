@@ -13,7 +13,7 @@ A: The workshop will be held on the NTNU Øya Campus. The room has not yet been 
 A: The workshop will begin at 11:00 on August 11 and end at 18:00 followed by an optional course dinner. On August 12 we will begin at 9:00 and finish at 15:00.   
 
 *Q: Do I need to live in Trondheim to register?*   
-A: No, however we will prioritize Norwegian students as we are sponsored by HUNT Cloud and Digital Life Norway Research School. Members of the DLN Research School may apply for travel grants.  
+A: No, however we will prioritize students of Norwegian institutions as we are sponsored by HUNT Cloud and Digital Life Norway Research School. Members of the DLN Research School may apply for travel grants.  
 
 *Q: Do I need to be a PhD student to register?*  
 A: No, however we will prioritize PhD students over Master's students and Postdoctoral fellows.  
