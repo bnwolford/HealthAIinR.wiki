@@ -1,11 +1,13 @@
 Resources for your learning journey   
 
-https://github.com/zenalapp/teach-yourself-r/wiki
+Recommended to start here: (R for Data Science)[https://r4ds.hadley.nz/]
+
+(Teach yourself R)[https://github.com/zenalapp/teach-yourself-r/wiki]
  
-https://github.com/GWC-DCMB/GWC-DCMB
+(GWC DCMB)[https://github.com/GWC-DCMB/GWC-DCMB]
 
-https://github.com/um-dang
+(Machine learning pipelines in R)[https://github.com/um-dang]
 
-https://www.r-project.org/other-docs.html
+(R documentation)[https://www.r-project.org/other-docs.html]
 
-https://adv-r.hadley.nz/
+(Advanced R)[https://adv-r.hadley.nz/]
