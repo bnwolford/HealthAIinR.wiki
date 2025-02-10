@@ -2,7 +2,7 @@ Resources for your learning journey
 
 Recommended to start here: (R for Data Science)[https://r4ds.hadley.nz/]
 
-(Teach yourself R)[https://github.com/zenalapp/teach-yourself-r/wiki]
+[Teach yourself R](https://github.com/zenalapp/teach-yourself-r/wiki)
  
 (GWC DCMB)[https://github.com/GWC-DCMB/GWC-DCMB]
 
