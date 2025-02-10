@@ -1,13 +1,13 @@
 Resources for your learning journey   
 
-Recommended to start here: [R for Data Science](https://r4ds.hadley.nz/)
+Recommended to start here: [R for Data Science](https://r4ds.hadley.nz/)   
+Also another great place to start [Riffomanas](https://riffomonas.org/generalR/)
 
-[Teach yourself R](https://github.com/zenalapp/teach-yourself-r/wiki)
- 
-[GWC DCMB](https://github.com/GWC-DCMB/GWC-DCMB)
-
-[Machine learning pipelines in R](https://github.com/um-dang)
-
-[R documentation](https://www.r-project.org/other-docs.html)
-
-[Advanced R](https://adv-r.hadley.nz/)
+[Teach yourself R](https://github.com/zenalapp/teach-yourself-r/wiki)   
+[GWC DCMB](https://github.com/GWC-DCMB/GWC-DCMB)   
+[Machine learning pipelines in R](https://github.com/um-dang)   
+[R documentation](https://www.r-project.org/other-docs.html)   
+[Advanced R](https://adv-r.hadley.nz/)   
+Another [tidyverse tutorial](https://cbdm-01.zdv.uni-mainz.de/~galanisl/danalysis/)   
+Survival analysis in R [notes](https://myweb.uiowa.edu/pbreheny/7210/f19/notes.html)   
+How to use [knitr](https://kbroman.org/knitr_knutshell/)   
