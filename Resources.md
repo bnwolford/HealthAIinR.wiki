@@ -1,4 +1,4 @@
-Resources for your learning journey   
+## Resources for your learning journey   
 
 Recommended to start here: [R for Data Science](https://r4ds.hadley.nz/)   
 Also another great place to start [Riffomanas](https://riffomonas.org/generalR/)
