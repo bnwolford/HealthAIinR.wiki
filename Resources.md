@@ -3,6 +3,7 @@
 Recommended to start here: [R for Data Science](https://r4ds.hadley.nz/)   
 Also another great place to start [Riffomanas](https://riffomonas.org/generalR/)
 
+[The Carpentries lessons](https://carpentries.org/lessons/)
 [Teach yourself R](https://github.com/zenalapp/teach-yourself-r/wiki)   
 [GWC DCMB](https://github.com/GWC-DCMB/GWC-DCMB)   
 [Machine learning pipelines in R](https://github.com/um-dang)   
