@@ -14,3 +14,4 @@ Survival analysis in R [notes](https://myweb.uiowa.edu/pbreheny/7210/f19/notes.h
 How to use [knitr](https://kbroman.org/knitr_knutshell/)    
 How to use [caret](https://topepo.github.io/caret/index.html)   
 [Hands on Machine Learning with R](https://bradleyboehmke.github.io/HOML/)   
+[Workshop Hands-on Machine Learning in R Material](https://github.com/katrienantonio/hands-on-machine-learning-R-module-1)   
