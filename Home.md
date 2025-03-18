@@ -7,5 +7,6 @@ Register [here](https://forms.office.com/e/GpdEnJH7wm)
 Course leader: [Brooke Wolford, PhD](https://www.ntnu.edu/employees/brookewo) [(brookewo@ntnu.no)](mailto:brookewo@ntnu.no)  
 Guest instructor: [Kelly Sovacool, PhD](https://github.com/kelly-sovacool)  
 Virtual zoom meeting for HUNT Cloud onboarding: June 24, 14:00 CET  
+Workshop Room TBD, [Øya Campus](https://www.ntnu.no/oya)
 
 ![Course logo](https://github.com/bnwolford/HealthAIinR/blob/main/healthAI_course_logo_v3.jpg)
