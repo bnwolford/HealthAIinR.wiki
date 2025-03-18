@@ -17,3 +17,6 @@ A: No, however we will prioritize students of Norwegian institutions as we are s
 
 *Q: Do I need to be a PhD student to register?*  
 A: No, however we will prioritize PhD students over Master's students and Postdoctoral fellows.  
+
+*Q: I'm from out of town. Where should I stay?*
+A: Hotels in the Midtbyen area of Trondheim are an easy walk or bus ride to campus. For example, Thon Hotel Trondheim is about a 18 minute walk from the Øya campus. Comfort Hotel Trondheim would be about 22 minutes.
