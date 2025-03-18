@@ -3,25 +3,15 @@ This schedule is preliminary and will be finalized in July 2025.
 # Day 1
 
 11:00 AM - 11:15 AM: Registration  
-
 11:15 AM-11:30 AM: Welcome  
-
 11:30 AM - 12:00 PM: Module 1: Introduction to R   
-
 12:00 PM - 1:00 PM: Lunch Break   
- 
 1:00 PM – 2:15 PM: Module 2: Data Handling in R   
- 
 2:15 PM - 3:00 PM Activity 1  
- 
 3:00 PM - 3:15 PM Coffee break  
- 
 3:15 PM - 4:15 PM: Module 3: Data Visualization with ggplot2  
- 
 4:15 PM - 5:30 PM: Module 4: Statistical Analysis in R  
- 
 5:30 PM - 5:45 PM: Recap and Day 1 Closing  
- 
 6:30 PM Course Dinner  
  
 
