@@ -3,7 +3,7 @@ Schedule is preliminary and will be finalized in July 2025.
 #Day 1
 
 11:00 AM - 11:15 AM: Registration  
- 
+
 11:15 AM-11:30 AM: Welcome  
 
 11:30 AM - 12:00 PM: Module 1: Introduction to R   
