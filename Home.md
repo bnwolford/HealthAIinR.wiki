@@ -6,7 +6,6 @@ This 1.5-day workshop at NTNU in Trondheim, Norway is geared towards students wi
 Register [here](https://forms.office.com/e/GpdEnJH7wm)  
 Course leader: [Brooke Wolford, PhD](https://www.ntnu.edu/employees/brookewo) [(brookewo@ntnu.no)](mailto:brookewo@ntnu.no)  
 Guest instructor: [Kelly Sovacool, PhD](https://github.com/kelly-sovacool)  
-Virtual zoom meeting for HUNT Cloud onboarding: June 5, 13:00-13:30 CET  
-Workshop Room TBD, [Øya Campus](https://www.ntnu.no/oya)
+Meeting location: [Kunnskapssenteret: KS12 on the NTNU Øya Campus](https://use.mazemap.com/#v=1&config=ntnu&campusid=3&zlevel=1&center=10.387795,63.421051&zoom=18&sharepoitype=poi&sharepoi=1001283084)
 
 ![Course logo](https://github.com/bnwolford/HealthAIinR/blob/main/healthAI_course_logo_v3.jpg)
