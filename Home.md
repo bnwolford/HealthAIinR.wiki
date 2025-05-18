@@ -8,4 +8,4 @@ Course leader: [Brooke Wolford, PhD](https://www.ntnu.edu/employees/brookewo) [(
 Guest instructor: [Kelly Sovacool, PhD](https://github.com/kelly-sovacool)  
 Meeting location: [Kunnskapssenteret: KS12 on the NTNU Øya Campus](https://use.mazemap.com/#v=1&config=ntnu&campusid=3&zlevel=1&center=10.387795,63.421051&zoom=18&sharepoitype=poi&sharepoi=1001283084)
 
-![Course logo](https://github.com/bnwolford/HealthAIinR/blob/main/healthAI_course_logo_v3.jpg)
+![Course logo](https://github.com/bnwolford/HealthAIinR/blob/main/misc/healthAI_course_logo_v3.jpg)
