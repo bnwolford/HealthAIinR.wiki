@@ -38,9 +38,10 @@
 * Evaluating model performance
 * Model interpretation and visualization
 
+# Code for the Modules
+You can access the code [here](https://github.com/bnwolford/HealthAIinR/blob/main/modules/README.md)
 
-
-Learning outcomes  
+# Learning outcomes  
 •	Set up and navigate the RStudio environment.
 •	Familiarize with R syntax and core concepts.
 •	Define sensitive data and understand the ethical considerations for its analysis
