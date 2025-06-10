@@ -21,5 +21,5 @@ A: No, however we will prioritize PhD students over Master's students and Postdo
 *Q: I'm from out of town. Where should I stay?*   
 A: Hotels in the Midtbyen area of Trondheim are an easy walk or bus ride to campus. For example, Thon Hotel Trondheim is about a 18 minute walk from the Øya campus. Comfort Hotel Trondheim would be about 22 minutes.
 
-*Q: What do we do for lunch?  
+*Q: What do we do for lunch?*. 
 A: We recommend you eat at [Sit Kafe AX](https://use.mazemap.com/#v=1&campusid=597&zlevel=1&center=10.394357,63.420589&zoom=18&sharepoitype=poi&sharepoi=1002265185) in the Helgasetr where we meet or [Kafe Øya](https://www.sit.no/mat-og-drikke/vare-spisesteder/sit-kafe-oya) across the street in Øya Helsehus.
