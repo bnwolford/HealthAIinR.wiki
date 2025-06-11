@@ -6,7 +6,7 @@
 **Guest Instructor**  
 [Kelly Sovacool](https://github.com/kelly-sovacool) is a Bioinformatics Software Engineer at the Frederick National Laboratory for Cancer Research, Maryland, USA. She has a PhD in Bioinformatics from the University of Michigan. Together with Brooke, Kelly co-led the Girls Who Code Club at University of Michigan Department of Computational Medicine and Bioinformatics, teaching high school students Python for Data Science. Notably, Dr. Sovacool is a certified Software Carpentry instructor and co-led the development of a custom workshop curriculum integrating R, unix, and git.
 
-**Guest Instructor**
+**Guest Instructor**. 
 [Emma Skarstein](https://github.com/emmaSkarstein) got her PhD in Statistics at NTNU in 2021. She now works for the Norwegian Public Roads Administration modelling annual average daily traffic. She co-leads the R-ladies Trondheim chapter.
 
 **Course facilitators**   
