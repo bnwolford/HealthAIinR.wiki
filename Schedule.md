@@ -12,7 +12,7 @@ This schedule is preliminary and will be finalized in July 2025.
 3:15 PM - 4:15 PM: Module 3: Data Visualization with ggplot2  
 4:15 PM - 5:30 PM: Module 4: Statistical Analysis in R  
 5:30 PM - 5:45 PM: Recap and Day 1 Closing  
-6:30 PM Course Dinner  
+6:15 PM Course Dinner at Frati
  
 
 # Day 2  
