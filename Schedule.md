@@ -19,7 +19,7 @@ This schedule is preliminary and will be finalized in July 2025.
  
 9:00 AM - 9:30 AM: Recap and Q&A   
  
-9:30 AM - 11:00 AM: Activity 2  and coffee 
+9:30 AM - 11:00 AM: Activity 2  and coffee   
  
 11:00 AM - 11:15 AM: Brain Break
  
