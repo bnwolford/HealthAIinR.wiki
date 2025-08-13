@@ -10,10 +10,8 @@
 [Emma Skarstein](https://github.com/emmaSkarstein) got her PhD in Statistics at NTNU in 2021. She now works for the Norwegian Public Roads Administration modelling annual average daily traffic. She co-leads the R-ladies Trondheim chapter.
 
 **Course facilitators**   
-[Matteo Sangermani, PhD](https://www.ntnu.no/ansatte/matteo.sangermani)   
 [Nikhil Arora, PhD](https://www.ntnu.edu/employees/nikhil.arora)   
 [Marion Denos, PhD](https://www.ntnu.edu/employees/marion.denos)   
-[Rebecka Hjort, PhD](https://www.ntnu.edu/employees/rebecka.hjort)  
 [Schyler Bennett](https://www.ntnu.edu/employees/schyler.bennett)  
 [Marta Riise Mosknes](https://www.ntnu.no/ansatte/marta.r.moksnes)
 
